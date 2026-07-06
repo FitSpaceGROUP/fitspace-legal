@@ -6,120 +6,229 @@
 <title>FitSpace — Privacy Policy</title>
 <style>
   :root { color-scheme: light dark; }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-         max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; line-height: 1.6; color: #1c1c1e; background: #fff; }
-  h1 { font-size: 1.9rem; margin-bottom: 4px; }
-  h2 { font-size: 1.25rem; margin-top: 32px; border-bottom: 1px solid #e5e5ea; padding-bottom: 6px; }
-  .updated { color: #6b6b70; font-size: 0.9rem; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 780px; margin: 0 auto; padding: 40px 22px 90px; line-height: 1.65;
+    color: #1c1c1e; background: #ffffff;
+  }
+  h1 { font-size: 2rem; margin-bottom: 4px; }
+  h2 { font-size: 1.3rem; margin-top: 38px; border-bottom: 1px solid #e5e5ea; padding-bottom: 6px; }
+  h3 { font-size: 1.05rem; margin-top: 24px; }
+  .updated { color: #6b6b70; font-size: 0.9rem; margin-top: 0; }
+  .note { color: #6b6b70; font-size: 0.9rem; }
   a { color: #1a7f5a; }
   ul { padding-left: 22px; }
+  li { margin: 4px 0; }
   code { background: #f2f2f7; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #e5e5ea; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f7f7fa; }
+  hr { border: none; border-top: 1px solid #e5e5ea; margin: 32px 0; }
   @media (prefers-color-scheme: dark) {
     body { color: #e5e5ea; background: #000; }
-    h2 { border-color: #2c2c2e; } code { background: #1c1c1e; } .updated { color: #9a9aa0; }
+    h2 { border-color: #2c2c2e; }
+    h3 { color: #f2f2f7; }
+    code { background: #1c1c1e; }
+    .updated, .note { color: #9a9aa0; }
+    th { background: #1c1c1e; }
+    th, td { border-color: #2c2c2e; }
+    hr { border-top-color: #2c2c2e; }
   }
 </style>
 </head>
 <body>
   <h1>FitSpace Privacy Policy</h1>
-  <p class="updated">Last updated: 6 June 2026</p>
+  <p class="updated">Effective date: <em>6 July 2026</em></p>
 
   <p>
-    This Privacy Policy explains how the FitSpace mobile application ("FitSpace", "we", "us", or "our")
-    collects, uses, and protects your information. By creating an account and using FitSpace, you agree
-    to the practices described below.
+    FitSpace ("FitSpace", "the app", "we", "us", or "our") is a personal fitness companion for iOS.
+    This Privacy Policy explains what information we collect, why we collect it, who we share it with,
+    and the choices and rights you have. It is written to comply with the UK General Data Protection
+    Regulation (UK GDPR), the EU GDPR, and Apple's App Store requirements.
   </p>
-
-  <h2>1. Information We Collect</h2>
-  <ul>
-    <li><strong>Account information.</strong> When you register, we collect your email address and a securely
-      hashed password. You may optionally add a display name, username, and profile photo.</li>
-    <li><strong>Profile &amp; onboarding details.</strong> Information you provide during setup, such as gender,
-      age, height/weight (used to calculate BMI), preferred sports, and general location/country.</li>
-    <li><strong>Fitness content.</strong> Workouts, programmes, exercise logs, scores, and any posts, comments,
-      or messages you create within the app.</li>
-    <li><strong>Health data (Apple Health / HealthKit).</strong> With your explicit permission, FitSpace reads
-      metrics such as steps, active energy, heart rate, and workouts from Apple Health to display your fitness
-      statistics, and may write workouts you complete back to Apple Health. This data is used only to provide
-      app features and is <strong>never</strong> used for advertising or sold to third parties.</li>
-    <li><strong>Location.</strong> With your permission, we use your device location to support location-based
-      features such as finding nearby gyms and tracking outdoor activities.</li>
-    <li><strong>Photos.</strong> With your permission, we access your camera/photo library so you can set a
-      profile picture and share images in posts.</li>
-    <li><strong>Usage &amp; device data.</strong> Basic device information needed to operate the app reliably.</li>
-  </ul>
-
-  <h2>2. How We Use Your Information</h2>
-  <ul>
-    <li>To create and manage your account and authenticate you.</li>
-    <li>To provide core features: workout programmes, statistics, achievements, social posts, and messaging.</li>
-    <li>To display health and activity insights you have chosen to share.</li>
-    <li>To maintain the security, integrity, and performance of the app.</li>
-  </ul>
-
-  <h2>3. Apple Health (HealthKit) Data</h2>
   <p>
-    FitSpace's use of HealthKit data complies with Apple's requirements. Health information accessed through
-    HealthKit is used solely to provide health and fitness features within the app. We do not use HealthKit
-    data for marketing or advertising, and we do not disclose it to third parties for those purposes. You can
-    revoke FitSpace's access to Health data at any time in <code>Settings &gt; Privacy &amp; Security &gt; Health</code>.
+    The app is operated by <strong>Kamal Ameen-Ali</strong>, an individual developer based in the United
+    Kingdom. For the purposes of UK/EU data protection law, we act as the <strong>data controller</strong>
+    for the personal data described below.
   </p>
-
-  <h2>4. How Your Information Is Stored</h2>
   <p>
-    Your account and app content are stored using <strong>Supabase</strong>, our backend and database provider,
-    which hosts data on secure cloud infrastructure protected by access controls and row-level security.
-    Health data read from Apple Health remains on your device unless a specific feature you use requires
-    processing it to provide a result.
+    If you have any questions about this policy or your data, contact us at:
+    <a href="mailto:kamal_ali97@hotmail.co.uk">kamal_ali97@hotmail.co.uk</a>.
   </p>
 
-  <h2>5. Third-Party Services</h2>
-  <p>FitSpace relies on a small number of third-party services to function:</p>
+  <h2>1. Summary</h2>
   <ul>
-    <li><strong>Supabase</strong> — authentication, database, and file storage.</li>
-    <li><strong>Google Maps / Places</strong> — to power the gym-finder map and location search.</li>
-    <li><strong>OpenAI</strong> — to generate personalised workout programmes from the preferences you provide.</li>
+    <li>We collect the account and profile details you give us, the fitness content you create, and (with your permission) health and location data.</li>
+    <li>We use trusted third-party processors to run the app: <strong>Supabase</strong> (backend, database, authentication, storage), <strong>Google AdMob</strong> (advertising), <strong>RevenueCat</strong> and <strong>Apple</strong> (subscriptions and payments), and <strong>OpenAI</strong> (AI workout-programme generation).</li>
+    <li>Apple <strong>Health (HealthKit)</strong> data is only read to display your fitness metrics inside the app. It is never used for advertising and is never sold.</li>
+    <li>Ads shown by Google AdMob may use device identifiers and usage data for advertising. See Section 6.</li>
+    <li>You can delete your account and all associated data at any time (Section 9).</li>
+    <li>We do <strong>not</strong> sell your personal data.</li>
   </ul>
-  <p>These providers process data only as needed to deliver their respective features.</p>
 
-  <h2>6. Sharing of Information</h2>
+  <h2>2. Information We Collect</h2>
+
+  <h3>2.1 Account and authentication information</h3>
+  <ul>
+    <li>Your <strong>email address</strong> and a securely hashed password (managed by Supabase Auth), <strong>or</strong></li>
+    <li>If you choose social sign-in, an authentication token and basic account identifier from <strong>Sign in with Apple</strong> or <strong>Google Sign-In</strong>. (With Sign in with Apple you may choose to hide your email using Apple's private relay.)</li>
+  </ul>
+
+  <h3>2.2 Profile and onboarding details</h3>
+  <ul>
+    <li>Display name / full name, username, and bio</li>
+    <li>Gender</li>
+    <li>Date of birth (used to calculate your age)</li>
+    <li>Height and weight (used to calculate and display your BMI)</li>
+    <li>General location — country, and an approximate address / coordinates you set</li>
+    <li>Preferred sports and training preferences</li>
+    <li>Profile photo</li>
+    <li>Notification and availability preferences</li>
+  </ul>
+
+  <h3>2.3 Fitness content you create</h3>
+  <ul>
+    <li>Workout programmes, workouts, exercise logs, sets, scores, and progress</li>
+    <li>Answers to the workout-programme questionnaire (goals, experience level, training schedule, available equipment, and any <strong>injuries or physical limitations</strong> you choose to enter)</li>
+  </ul>
+
+  <h3>2.4 Social and messaging content</h3>
+  <p>FitSpace includes optional social features. If you use them, we store:</p>
+  <ul>
+    <li>Posts you create, including captions and images</li>
+    <li>Comments and likes</li>
+    <li>Follow / follower relationships</li>
+    <li>Direct messages you send to other users, including text, images, and shared workout data</li>
+    <li>In-app activity and notifications (likes, comments, follows, mentions)</li>
+  </ul>
+  <p class="note">Content you post publicly (posts, comments, username, profile photo) can be seen by other users of the app.</p>
+
+  <h3>2.5 Apple Health (HealthKit) data — optional</h3>
+  <p>If you grant permission, FitSpace <strong>reads</strong> the following from Apple Health to display your fitness metrics in the app:</p>
+  <ul>
+    <li>Weight, height, body-fat percentage, and BMI</li>
+    <li>Steps and walking/running distance</li>
+    <li>Active energy and basal energy (calories)</li>
+    <li>Heart rate and resting heart rate</li>
+    <li>Workouts, water intake, and sleep</li>
+  </ul>
   <p>
-    We do not sell your personal information. Content you choose to make public within the app (such as posts,
-    comments, or your public profile) is visible to other FitSpace users. We may disclose information if
-    required by law or to protect the rights, safety, and security of our users and service.
+    Health data is used <strong>only</strong> to show you your own metrics and progress inside the app.
+    In line with Apple's rules, we do <strong>not</strong> use Health data for advertising or marketing,
+    and we do <strong>not</strong> sell it or share it with data brokers. You can grant or revoke this access
+    at any time in iOS <strong>Settings &rarr; Privacy &amp; Security &rarr; Health</strong>.
   </p>
 
-  <h2>7. Your Rights &amp; Choices</h2>
+  <h3>2.6 Location data — optional</h3>
+  <p>If you grant permission, FitSpace uses your device location to track outdoor workouts (such as running and cycling) and to help set your general location/country. You can change or revoke location permission at any time in iOS Settings.</p>
+
+  <h3>2.7 Camera and photo library — optional</h3>
+  <p>With your permission, FitSpace accesses your camera and photo library so you can take or choose a profile photo, add images to posts and messages, and save workout summaries to your photos.</p>
+
+  <h3>2.8 Subscription and purchase data</h3>
+  <p>When you purchase a Premium subscription, the transaction is handled by Apple's In-App Purchase system and managed through <strong>RevenueCat</strong>. We receive your subscription status (for example, whether Premium is active and when it expires). Your RevenueCat customer identifier is set to your FitSpace user ID so your subscription can be matched to your account. We do <strong>not</strong> receive or store your full payment card details — those are handled by Apple.</p>
+
+  <h3>2.9 Advertising data</h3>
+  <p>FitSpace shows rewarded ads via <strong>Google AdMob</strong>. To serve ads, Google's SDK may collect device identifiers and usage/interaction data. See Section 6 for detail.</p>
+
+  <h3>2.10 Data stored on your device</h3>
+  <p>Some data (such as preferences and cached content) is stored locally on your device using standard iOS storage mechanisms. This stays on your device unless it is synced to your account.</p>
+
+  <h2>3. How We Use Your Information</h2>
   <ul>
-    <li>You can edit your profile information at any time within the app.</li>
-    <li>You can revoke Health, Location, Camera, and Photo permissions in your device Settings.</li>
-    <li>You can request deletion of your account and associated data by contacting us (see below). We will
-      delete your personal data within a reasonable period, except where retention is required by law.</li>
+    <li>Create and manage your account and authenticate you</li>
+    <li>Provide core features: workout tracking, programmes, progress, and dashboards</li>
+    <li>Generate personalised AI workout programmes (see Section 5)</li>
+    <li>Power optional social and messaging features</li>
+    <li>Display your Apple Health metrics (if you enable Health access)</li>
+    <li>Track outdoor workouts using location (if you enable location access)</li>
+    <li>Process and manage Premium subscriptions</li>
+    <li>Show ads to users on the free tier</li>
+    <li>Send notifications you have opted into</li>
+    <li>Maintain security, prevent abuse, and comply with legal obligations</li>
   </ul>
+
+  <h3>Legal bases (UK/EU GDPR)</h3>
+  <ul>
+    <li><strong>Contract</strong> — to provide the app and the features you request.</li>
+    <li><strong>Consent</strong> — for optional access to Health data, location, camera/photos, notifications, and for personalised advertising where applicable. You may withdraw consent at any time.</li>
+    <li><strong>Legitimate interests</strong> — to keep the app secure, prevent fraud/abuse, and improve the service.</li>
+    <li><strong>Legal obligation</strong> — where we must retain or disclose data to comply with the law.</li>
+  </ul>
+
+  <h2>4. Third Parties and Data Sharing</h2>
+  <p>We share data with the following service providers ("processors"), who process it on our behalf to run the app. We do not sell your personal data.</p>
+  <table>
+    <thead>
+      <tr><th>Provider</th><th>Purpose</th><th>Data involved</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Supabase</strong></td><td>Backend, database, authentication, file storage</td><td>Account, profile, fitness content, social/messaging content, images</td></tr>
+      <tr><td><strong>Google AdMob</strong> (Google)</td><td>Serving in-app ads</td><td>Device identifiers, usage/interaction data (see Section 6)</td></tr>
+      <tr><td><strong>RevenueCat</strong></td><td>Subscription management</td><td>Subscription status, user ID, purchase events</td></tr>
+      <tr><td><strong>Apple</strong></td><td>In-App Purchase / payments, Sign in with Apple, HealthKit</td><td>Purchase transactions, authentication token</td></tr>
+      <tr><td><strong>Google</strong></td><td>Google Sign-In (optional)</td><td>Authentication token, basic account identifier</td></tr>
+      <tr><td><strong>OpenAI</strong></td><td>AI workout-programme generation</td><td>Questionnaire answers, including any injuries/limitations you enter (see Section 5)</td></tr>
+    </tbody>
+  </table>
+  <p>Each provider processes data under its own privacy policy and applicable data processing terms. We may also disclose information if required by law or to protect our rights, users, or the public.</p>
+
+  <h2>5. AI Workout-Programme Generation (OpenAI)</h2>
+  <p>When you ask FitSpace to generate a workout programme, your questionnaire answers — such as your fitness goals, experience level, training schedule, available equipment, and any injuries or limitations you enter — are sent to <strong>OpenAI</strong> through our secure server (a Supabase Edge Function) to produce your programme. This request is used solely to generate your programme. We do not send your name, email, or Apple Health data to OpenAI for this purpose.</p>
+
+  <h2>6. Advertising and Identifiers</h2>
+  <p>The free tier of FitSpace shows rewarded ads provided by <strong>Google AdMob</strong>. To deliver these ads, Google's SDK may collect and process:</p>
+  <ul>
+    <li><strong>Device identifiers</strong> (such as the identifier for advertisers / vendor identifier), and</li>
+    <li><strong>Usage data</strong> (such as ad interactions and device/technical information).</li>
+  </ul>
+  <p>This data may be used by Google for advertising, including measuring ad performance and, where permitted, showing more relevant ads.</p>
+  <p><strong>App Tracking Transparency (ATT).</strong> Apple requires apps that track you across other companies' apps and websites to ask permission first. FitSpace does not currently present an ATT prompt, so where required ads are served on a non-personalised / limited basis. Premium subscribers do not see ads.</p>
+  <p>You can limit ad tracking on your device at any time in iOS <strong>Settings &rarr; Privacy &amp; Security &rarr; Tracking</strong> and <strong>Settings &rarr; Privacy &amp; Security &rarr; Apple Advertising</strong>.</p>
+  <p>For more on how Google uses data from apps that use its services, see Google's privacy policy at <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+
+  <h2>7. Children's Privacy</h2>
+  <p>FitSpace is not intended for children under 13 (or the minimum age of digital consent in your country, which may be higher — for example 13–16 in parts of the UK/EU). We do not knowingly collect personal data from children under this age. If you believe a child has provided us with personal data, please contact us at <a href="mailto:kamal_ali97@hotmail.co.uk">kamal_ali97@hotmail.co.uk</a> and we will delete it.</p>
 
   <h2>8. Data Retention</h2>
-  <p>
-    We retain your information for as long as your account is active. When you delete your account, we remove
-    your personal data from our active systems, subject to legal retention obligations.
-  </p>
+  <p>We keep your personal data for as long as your account is active. In addition:</p>
+  <ul>
+    <li><strong>Inactive accounts</strong> are automatically deleted after <strong>18 months</strong> of inactivity (measured from your last sign-in), along with the associated profile and related data.</li>
+    <li>When you delete your account (see Section 9), your data is removed as described there.</li>
+    <li>We may retain limited information where necessary to comply with legal obligations, resolve disputes, or enforce our agreements.</li>
+  </ul>
 
-  <h2>9. Children's Privacy</h2>
-  <p>
-    FitSpace is not intended for children under the age of 13 (or the minimum age required in your country).
-    We do not knowingly collect personal information from children. If you believe a child has provided us
-    with personal data, please contact us so we can remove it.
-  </p>
+  <h2>9. Your Rights and Account Deletion</h2>
+  <h3>Deleting your account</h3>
+  <p>You can permanently delete your account from within the app at any time. When you do, your profile and associated data — including posts, comments, likes, follows, messages, workouts, and programmes — are permanently deleted from our database. Some data held by third parties (for example, Apple's record of your purchases) is governed by those providers' own policies.</p>
+  <h3>Your data protection rights (UK/EU GDPR)</h3>
+  <p>Subject to applicable law, you have the right to:</p>
+  <ul>
+    <li><strong>Access</strong> the personal data we hold about you</li>
+    <li><strong>Rectify</strong> inaccurate or incomplete data</li>
+    <li><strong>Erase</strong> your data ("right to be forgotten")</li>
+    <li><strong>Restrict</strong> or <strong>object</strong> to certain processing</li>
+    <li><strong>Data portability</strong> — receive your data in a portable format</li>
+    <li><strong>Withdraw consent</strong> at any time (for processing based on consent)</li>
+    <li><strong>Lodge a complaint</strong> with a supervisory authority. In the UK this is the Information Commissioner's Office (ICO) at <a href="https://ico.org.uk">https://ico.org.uk</a>.</li>
+  </ul>
+  <p>To exercise any of these rights, contact us at <a href="mailto:kamal_ali97@hotmail.co.uk">kamal_ali97@hotmail.co.uk</a>.</p>
 
-  <h2>10. Changes to This Policy</h2>
-  <p>
-    We may update this Privacy Policy from time to time. Material changes will be reflected by updating the
-    "Last updated" date at the top of this page.
-  </p>
+  <h2>10. Data Security</h2>
+  <p>We use industry-standard measures to protect your data, including encrypted connections (HTTPS/TLS), hashed passwords, and database access controls (row-level security) that restrict data access to authorised users. No method of transmission or storage is completely secure, but we take reasonable steps to protect your information.</p>
 
-  <h2>11. Contact Us</h2>
+  <h2>11. International Data Transfers</h2>
+  <p>Our service providers may process and store data on servers located outside the UK/EU (for example, in the United States). Where data is transferred internationally, we rely on appropriate safeguards such as standard contractual clauses or equivalent mechanisms as required by UK/EU data protection law.</p>
+
+  <h2>12. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. When we make material changes, we will update the "Effective date" above and, where appropriate, notify you within the app. Your continued use of FitSpace after changes take effect means you accept the updated policy.</p>
+
+  <h2>13. Contact Us</h2>
+  <p>If you have questions, requests, or complaints about this policy or your data, contact:</p>
   <p>
-    If you have questions about this Privacy Policy or your data, contact us at:<br />
-    <strong>Email:</strong> <a href="mailto:kamal_ali97@hotmail.co.uk">kamal_ali97@hotmail.co.uk</a>
+    <strong>Kamal Ameen-Ali</strong><br />
+    Email: <a href="mailto:kamal_ali97@hotmail.co.uk">kamal_ali97@hotmail.co.uk</a>
   </p>
 </body>
 </html>
